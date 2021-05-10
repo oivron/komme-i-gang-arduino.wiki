@@ -1,4 +1,4 @@
-# Arduino – Komme i gang
+![Visual Studio Code med Python](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
  
 Det finnes en egen app som er utviklet for å programmere Arduino mikrokontrollere. Men det kan likevel være gode grunner til å bruke Visual Studio Code i stedet:
 
