@@ -1,7 +1,112 @@
+# Arduino – Komme i gang
+ 
 Det finnes en egen app som er utviklet for å programmere Arduino mikrokontrollere. Men det kan likevel være gode grunner til å bruke Visual Studio Code i stedet:
 
 - Bedre tilpasningsmuligheter for elever med nedsatt syn.
 - Bedre støtte for skjermlesere.
-- Kan brukes til nesten alt. Elever kan bruke samme app til forskjellig programmering (matematikk, micro:bit, Lego og mye annet).
+- Kan brukes til nesten alt (matematikk, micro:bit, Lego og mye annet).
 
-Denne veilederen forklarer hvordan du kommer i gang med å programmere Arduino mikrokontrollere med Visual Studio Code. Den forklarer hvordan du installerer og konfigurerer Visual Studio Code, og hvordan du oppretter nye sketch. En sketch vil si et Arduino-program. Visual Studio Code er i dag den mest utbredte kildekodeeditoren som finnes.
+Denne veilederen forklarer hvordan du kommer i gang med å programmere Arduino mikrokontrollere med Visual Studio Code. Den forklarer hvordan du installerer og konfigurerer Visual Studio Code, og hvordan du oppretter en ny sketch (Arduino-program). Visual Studio Code er i dag den mest utbredte kildekodeeditoren i verden.
+
+## Installasjon
+
+Selv om du skal bruke Visual Studio Code, må du likevel installere Arduino IDE. Du trenger ikke forholde deg til den etter at den er installert, men disse to appene virker sammen. Når begge er installert, trenger du en extension i Visual Studio Code for Arduino. Den vil gi deg mye Arduino-funksjonalitet. Når den blir installert, får du samtidig en extension for C/C++ som også er nødvendig. Arduino programmeres som kjent i C++. Til slutt må du konfigurere Visual Studio Code for at alt skal fungere riktig.
+
+### Arduino
+
+Installer den nyeste versjonen av Arduino IDE 1.x fra arduino.cc. Du kan ikke bruke versjonen som ligger på Microsoft Store. Du kan pr. dags dato heller ikke bruke Arduino IDE 2 som er en helt ny versjon.
+
+### Visual Studio Code
+
+#### Grunnleggende
+
+1.	Installer først selve appen. Installasjonen av Visual Studio Code er beskrevet her.
+
+#### Legg til extension
+ 
+2.	Åpne Extensions (**Ctrl+Shift+X**) i Visual Studio Code. Dette gir deg et nytt felt til venstre i programvinduet.
+3.	Søk etter «arduino» fra søkefeltet øverst i Extensions-feltet. Installer den som kalles **Arduino** og som er utviklet av **Microsoft** ved å velge den blå Install-knappen.
+4.	Samtidig med Arduino blir også en extension for C/C++ installert. Du trenger begge for å programmere Arduino. 
+5.	Koble til den Arduino mikrokontrolleren du skal bruke ved hjelp av USB-kabelen som følger med.
+6.	Start Visual Studio Code på nytt.
+
+## Konfigurering
+
+### Legg til mappe
+
+Det er en fordel hvis du bruker en egen mappe til Arduino-prosjektene. Mappen bør hete Arduino.
+
+1.	Velg Open Folder (**Ctrl+K, Ctrl+O**).
+2.	Du får fram en dialogboks. Opprett en ny mappe under Dokumenter på maskinen din og kall den **Arduino**. Gå inn i den nye mappen i dialogen og velg deretter knappen **Velg mappe**.
+ 
+3.	Mappen du valgte åpnes nå i Explorer-feltet til venstre i Visual Studio Code. Alle filer du oppretter nå blir lagret i denne mappen.
+
+### Opprett en sketch
+
+Sketch er betegnelsen på Arduino-programmene du lager.
+1.	Opprett en ny fil (sketch) med **Ctrl+N**.
+2.	Lagre fila med **Ctrl+S**. Lagre med et passende navn i en undermappe til mappen Arduino. Alle sketch du lager må altså ligge i hver sin mappe under Arduino-mappa. Alle sketch må ha filtypen .ino.
+ 
+3.	Skriv litt kode, for eksempel kodeeksempelet under, og lagre på nytt (**Ctrl+S**). Det kan hende du får mange feil (røde streker) i programmet ditt, men det spiller ingen rolle nå.
+
+```
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(5000);
+}
+```
+
+### Initialiser
+ 
+1.	Åpne Command Palette (**Ctrl+Shift+P**). Søk etter og velg **Arduino: Initialize**.
+ 
+2.	Velg den Arduino mikrokontrolleren du bruker fra lista som kommer fram.
+ 
+3.	Visual Studio Code blir nå initialisert for Arduino. Du får også et par mapper i Arduino-mappa du opprettet tidligere (.vscode og libraries). Samtidig kjøres en analyse av fila du nettopp opprettet. Legg merke til at det er først nå Intellisense fungerer. Intellisense er en tjeneste i Visual Studio Code som viser deg forslag når du programmerer og som hjelper deg med å finne feil i programkoden din. Du vil se at de røde strekene i programmet ditt er borte, forutsatt at du har skrevet korrekt kode.
+
+### Velg Programmer og Serial Port
+ 
+1.	Velg **Select Programmer** nederst til høyre på statuslinja og velg **AVR ISP** fra lista som kommer fram.
+ 
+2.	Velg **Select Serial Port** på tilsvarende måte. Her må du velge den COM-porten som Arduino er koblet til. Du finner ut hva som er riktig COM-port ved å gå inn i Enhetsbehandling på datamaskinen (**Win+X > Enhetsbehandling**). Se under kategorien **Porter (COM og LPT)**. Hvis det ikke skjer noe når du velger Select Serial Port fra statuslinja, må du gjøre dette manuelt. Se neste punkt.
+ 
+3.	Du kan alternativt velge riktig COM-port ved å redigere fila arduino.json som du finner i mappa Arduino\.vscode. Åpne fila i Visual Studio Code og skriv tilsvarende eksempelet under. Pass på så du får med et komma på slutten av linja over:
+
+```
+{
+    "sketch": "led.ino",
+    "board": "arduino:avr:uno",
+    "programmer": "arduino:avrisp",
+    "port": "COM6"
+}
+```
+
+### Last opp sketch til Arduino
+
+1.	Når du har skrevet ferdig en sketch, kan du kontrolere den med kommandoen **Verify** (**Ctrl+Alt+R**).
+2.	Hvis alt er riktig, er du klar til å overføre til Arduino. Velg kommandoen **Upload** (**Ctrl+Alt+U**) som laster opp fila til Arduino. Programmer kjøres automatisk når det er ferdig opplastet.
+ 
+ 
+3.	Husk at hver gang du oppretter en ny sketch, må den ligge i en separat mappe i Arduino-mappa. Du kan ikke ha flere sketch i samme mappe uten videre. Åpne Command Pallette (**Ctrl+Shift+P**). Søk etter og velg **Arduino: Select Sketch**  når du skal jobbe med en annen sketch.
+
+## Arduino Examples
+
+Da du installerte Arduino IDE, fikk du samtidig en god del sketch-eksempler. Eksemplene kan du åpne i Visual Studio Code.
+ 
+1.	Åpne Command Palette (**Ctrl+Shift+P**) og søk etter og velg **Arduino: Examples**.
+ 
+2.	Du får fram en filutforsker som viser alle sketch-eksemplene.
+3.	Åpne for eksempel **Built-in Examples > 01. Basics > Blink**.
+ 
+4.	Du får et nytt vindu av Visual Studio Code med Blink-eksempelet.
+5.	Åpne selve sketch-fila Blink.ino i det nye vinduet.
+6.	Legg merke til at Visual Studio Code automatisk kjører en analyse av Blink.ino.
+7.	Last opp fila til Arduino (**Ctrl+Alt+U**). Fila kjøres automatisk når den er ferdig opplastet.
+8.	Lukk vinduet og gå tilbake til det opprinnelige vinduet med Visual Studio Code.
+ 
+9.	Alle eksempelfilene du åpner blir lagret i en ny mappe som kalles **generated_examples** i mappen Arduino.
+ 
+10.	Hvis du nå ønsker å gå tilbake til en annen sketch, må du bruke kommandoen **Arduino: Select Sketch** fra Command Palette (**Ctrl+Shift+P**).
