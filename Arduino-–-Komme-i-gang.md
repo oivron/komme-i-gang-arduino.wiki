@@ -1,4 +1,4 @@
-![Arduino med Visual Studio Code](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/VSCode%20i%20ny%20mappe.png)
+![Arduino med Visual Studio Code](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/VSCode%20Arduino.png)
  
 Det finnes en egen app som er utviklet for å programmere Arduino mikrokontrollere. Men det kan likevel være gode grunner til å bruke Visual Studio Code i stedet:
 
@@ -23,7 +23,7 @@ Installer den nyeste versjonen av Arduino IDE 1.x fra arduino.cc. Du kan ikke br
 1.	Installer først selve appen. Installasjonen av Visual Studio Code er beskrevet her.
 
 #### Legg til extension
- 
+![Arduino med Visual Studio Code](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/Arduino%20Extension.png)
 2.	Åpne Extensions (**Ctrl+Shift+X**) i Visual Studio Code. Dette gir deg et nytt felt til venstre i programvinduet.
 3.	Søk etter «arduino» fra søkefeltet øverst i Extensions-feltet. Installer den som kalles **Arduino** og som er utviklet av **Microsoft** ved å velge den blå Install-knappen.
 4.	Samtidig med Arduino blir også en extension for C/C++ installert. Du trenger begge for å programmere Arduino. 
@@ -37,6 +37,7 @@ Installer den nyeste versjonen av Arduino IDE 1.x fra arduino.cc. Du kan ikke br
 Det er en fordel hvis du bruker en egen mappe til Arduino-prosjektene. Mappen bør hete Arduino.
 
 1.	Velg Open Folder (**Ctrl+K, Ctrl+O**).
+![Arduino med Visual Studio Code](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/Ny%20mappe%20dialog.png)
 2.	Du får fram en dialogboks. Opprett en ny mappe under Dokumenter på maskinen din og kall den **Arduino**. Gå inn i den nye mappen i dialogen og velg deretter knappen **Velg mappe**.
  
 3.	Mappen du valgte åpnes nå i Explorer-feltet til venstre i Visual Studio Code. Alle filer du oppretter nå blir lagret i denne mappen.
