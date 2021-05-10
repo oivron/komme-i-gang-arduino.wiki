@@ -1,4 +1,4 @@
-![Visual Studio Code med Python](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
+![Arduino med Visual Studio Code](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/VSCode%20i%20ny%20mappe.png)
  
 Det finnes en egen app som er utviklet for å programmere Arduino mikrokontrollere. Men det kan likevel være gode grunner til å bruke Visual Studio Code i stedet:
 
