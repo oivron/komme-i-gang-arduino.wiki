@@ -1,6 +1,6 @@
 ![Arduino med Visual Studio Code](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/VSCode%20Arduino.png)
  
-Det finnes en egen app som er utviklet for å programmere Arduino mikrokontrollere. Men det kan likevel være gode grunner til å bruke Visual Studio Code i stedet:
+Det finnes en egen [app som er utviklet for å programmere Arduino](https://www.arduino.cc/en/software) mikrokontrollere. Men det kan likevel være gode grunner til å bruke Visual Studio Code i stedet:
 
 - Bedre tilpasningsmuligheter for elever med nedsatt syn.
 - Bedre støtte for skjermlesere.
@@ -14,13 +14,13 @@ Selv om du skal bruke Visual Studio Code, må du likevel installere Arduino IDE.
 
 ### Arduino
 
-Installer den nyeste versjonen av Arduino IDE 1.x fra arduino.cc. Du kan ikke bruke versjonen som ligger på Microsoft Store. Du kan pr. dags dato heller ikke bruke Arduino IDE 2 som er en helt ny versjon.
+Installer den nyeste versjonen av Arduino IDE 1.x fra [arduino.cc](https://www.arduino.cc/en/software). Du kan ikke bruke versjonen som ligger på Microsoft Store. Du kan pr. dags dato heller ikke bruke Arduino IDE 2 som er en helt ny versjon.
 
 ### Visual Studio Code
 
 #### Grunnleggende
 
-1.	Installer først selve appen. Installasjonen av Visual Studio Code er beskrevet her.
+1.	Installer først selve appen. [Installasjonen av Visual Studio Code er beskrevet her](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
 
 #### Legg til extension
 ![Legg til Arduino extension](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/Arduino%20Extension.png)
