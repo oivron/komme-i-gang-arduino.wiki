@@ -24,6 +24,7 @@ Installer den nyeste versjonen av Arduino IDE 1.x fra [arduino.cc](https://www.a
 
 #### Legg til extension
 ![Legg til Arduino extension](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/Arduino%20Extension.png)
+
 2. Åpne Extensions (**Ctrl+Shift+X**) i Visual Studio Code. Dette gir deg et nytt felt til venstre i programvinduet.
 3. Søk etter «arduino» fra søkefeltet øverst i Extensions-feltet. Installer den som kalles **Arduino** og som er utviklet av **Microsoft** ved å velge den blå Install-knappen.
 4. Samtidig med Arduino blir også en extension for C/C++ installert. Du trenger begge for å programmere Arduino. 
