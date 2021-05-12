@@ -20,15 +20,15 @@ Installer den nyeste versjonen av Arduino IDE 1.x fra [arduino.cc](https://www.a
 
 #### Grunnleggende
 
-1.	Installer først selve appen. [Installasjonen av Visual Studio Code er beskrevet her](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
+1. Installer først selve appen. [Installasjonen av Visual Studio Code er beskrevet her](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
 
 #### Legg til extension
 ![Legg til Arduino extension](https://github.com/oivron/komme-i-gang-arduino/blob/main/img/Arduino%20Extension.png)
-2.	Åpne Extensions (**Ctrl+Shift+X**) i Visual Studio Code. Dette gir deg et nytt felt til venstre i programvinduet.
-3.	Søk etter «arduino» fra søkefeltet øverst i Extensions-feltet. Installer den som kalles **Arduino** og som er utviklet av **Microsoft** ved å velge den blå Install-knappen.
-4.	Samtidig med Arduino blir også en extension for C/C++ installert. Du trenger begge for å programmere Arduino. 
-5.	Koble til den Arduino mikrokontrolleren du skal bruke ved hjelp av USB-kabelen som følger med.
-6.	Start Visual Studio Code på nytt.
+2. Åpne Extensions (**Ctrl+Shift+X**) i Visual Studio Code. Dette gir deg et nytt felt til venstre i programvinduet.
+3. Søk etter «arduino» fra søkefeltet øverst i Extensions-feltet. Installer den som kalles **Arduino** og som er utviklet av **Microsoft** ved å velge den blå Install-knappen.
+4. Samtidig med Arduino blir også en extension for C/C++ installert. Du trenger begge for å programmere Arduino. 
+5. Koble til den Arduino mikrokontrolleren du skal bruke ved hjelp av USB-kabelen som følger med.
+6. Start Visual Studio Code på nytt.
 
 ## Konfigurering
 
